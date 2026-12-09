@@ -1,7 +1,7 @@
 # Rile — Tasarım Dokümanı
 
 **Tarih:** 2026-12-09  
-**Durum:** Taslak (Onay Bekliyor)  
+**Durum:** Onaylandı (2026-12-09)  
 **Lisans:** MIT OR Apache-2.0
 
 ---
